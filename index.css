@@ -1,0 +1,284 @@
+
+
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.nav-container{
+    display:flex;
+    justify-content: space-between;
+    margin:20px;
+}
+.nav-list-container{
+    list-style:none;
+    display:flex;
+    gap:20px;
+   
+
+
+    
+}
+.nav-list-container a{
+text-decoration:none;
+color:orange;
+position: relative;
+
+      
+      /*opacity: 0; /* for animation */
+      animation: slideDown 0.6s ease forwards;
+      transition: bottom 0.3s ease; /* for hover */
+    }
+
+    /* Hover: move item down slightly */
+    a:hover {
+      bottom: 15px;
+    }
+
+
+.home-section{
+     display: flex;
+     justify-content: space-around;
+   
+}
+.home-text-container{
+    height:500px;
+   
+   
+ 
+    /*background-image: url("https://www.fineoutput.com/assets/frontend/assets/img/hero-1-left.png") ;
+    background-size: cover;*/
+   
+    width:26%;
+    margin-top: 100px;
+    
+}
+.home-text-container h1 {
+    font-size: 40px;
+    font-family: poppins;
+    font-weight: 800;
+    color:rgb(92, 90, 90);
+
+}
+.home-text-container h2{
+    font-family: "poppins" ,sans-serif;
+    font-size: 24px;
+    color:rgb(150, 145, 145)
+
+}
+.home-text-container p {
+    font-family: "Montserrat";
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 1px;
+    color: grey;
+    margin: 30px 10px;
+}
+ button{
+    background: linear-gradient(to right, #ef7f1b, yellow);
+    border: none;
+    font-size: 12px;
+    font-weight: 800;
+   letter-spacing: 2px;
+    border-radius: 40px;
+    color:antiquewhite;
+    padding:15px 30px;
+    transition: color 2s ease;
+    text-transform: uppercase;
+}
+button:hover{
+    color:blueviolet
+}
+.output-img{
+   width:98%;
+   height:600px;
+    background-image: url("https://www.fineoutput.com/assets/frontend/assets/img/522778-PIZLIX-636.jpg");
+    
+}
+.services-section{
+    background-color: beige;
+   margin: 100px;
+    padding: 100px 0px;
+}
+
+.services-head-container {
+    text-align: center;
+    font-family: Montserrat;
+    
+}
+.services-head-container h2{
+     font-size: 24px;
+    
+     font-weight: 700;
+}
+.services-head-container img{
+    width:120px;
+
+    
+}
+.services-head-container p {
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: grey;
+}
+
+.cards-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap:40px;
+    padding: 40px 10px;
+
+   
+}
+.cards{
+    width:300px;
+    background-color: aliceblue;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    height:400px;
+
+}
+.icon-card{
+   
+height:80px;
+width:80px;
+border-radius:50px ;
+display: flex;
+justify-content: center;
+align-items: center;
+
+margin:20px 0px;}
+.icon-card i {
+  animation-name: rotate;
+  animation-duration: 6s; /* 3s rotate + 3s pause */
+  animation-iteration-count: infinite;
+  animation-timing-function: linear;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg); }
+  50% { transform: rotate(360deg); }
+  100% { transform: rotate(360deg); } /* back to start */
+}
+
+
+.card-1{
+ background-color: lightblue;
+}
+.card-2{
+background:radial-gradient(yellow,orange);
+color:blue
+}
+.card-3{
+background-color: lightblue;
+color:green
+}
+.card-4{
+ background: radial-gradient(pink);
+ color: rgb(218, 58, 111);
+}
+.card-5{
+background-color: rgb(156, 173, 173);
+color:gray
+}
+.card-6{
+background:radial-gradient(rgb(131, 124, 228),#a897f5);
+color:rgb(211, 42, 211)
+}
+.icon-card .icon{
+
+color:rgb(47, 0, 255)
+}
+.card-text{
+    text-align: center;
+    font-family: montserrat;
+    color: rgb(83, 78, 78);
+    
+
+}
+
+.card-text p{
+    font-family: "Montserrat";
+    font-size: 14px;
+    line-height: 25px;
+    letter-spacing: 1px;
+    color: grey;
+    margin:10px 0px;
+}
+
+.about-sec-container{
+    display: flex;
+}
+
+.about-head-container {
+    text-align: center;
+    font-family: "Montserrat";
+    
+}
+.about-head-container img {
+   width:100px
+    
+}
+
+.about-carousal-container{
+    width:60%;
+    height:200px;
+}
+.about-card-container{
+    display:flex;
+}
+
+.footer-top-container{
+    background-color: #ef7f1b;
+    color:white;
+    font-family:Montserrat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+}
+.footer-top-container h2{
+    font-size:24px;
+    font-weight: 700;
+}
+.footer-top-container p {
+    font-size: 18px;
+    font-weight: 500;
+}
+.footer-top-container .mail-us-button{
+
+     border:1px solid aliceblue;
+     background: transparent;
+}
+.dotted-line{
+ color:#5a4646;
+ width:100px;
+
+
+}    
+.mail-us-button:hover{
+ background-color: azure;
+ color:black;
+
+}
+.footer-container{
+    display: flex;
+}
+.logo-img{
+    width:150px;
+}
+.row{
+    display: flex;
+    flex-direction: column;
+}
+.row-1{
+    width:30%;
+}
+.row-2{
+    width:20%;
+}
